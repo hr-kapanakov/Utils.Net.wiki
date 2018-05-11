@@ -1,0 +1,39 @@
+## `ActiveDirectoryHelper`
+
+Contains methods for work with Active Directory.
+```csharp
+public static class Utils.Net.Helpers.ActiveDirectoryHelper
+
+```
+
+Static Methods
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `GroupPrincipal` | GetGroup(`String` groupName) | Gets a certain group on Active Directory. | 
+| `UserPrincipal` | GetUser(`String` userName) | Gets a certain user on Active Directory. | 
+| `ArrayList` | GetUserAuthorizationGroups(`String` userName) | Gets a list of the users authorization groups. | 
+| `ArrayList` | GetUserGroups(`String` userName) | Gets a list of the users group memberships. | 
+| `Boolean` | IsAccountLocked(`String` userName) | Checks if user account is locked. | 
+| `Boolean` | IsUserExisiting(`String` userName) | Checks if user exists on AD. | 
+| `Boolean` | IsUserExpired(`String` userName) | Checks if the User Account is Expired. | 
+| `Boolean` | IsUserGroupMember(`String` userName, `String` groupName) | Checks if user is a member of a given group. | 
+| `Boolean` | ValidateCredentials(`String` userName, `String` password) | Validates the username and password of a given user. | 
+
+
+## `WPFHelper`
+
+Provides a set of static methods for work with WPF objects.
+```csharp
+public static class Utils.Net.Helpers.WPFHelper
+
+```
+
+Static Methods
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `T` | FindVisualAncestor(this `DependencyObject` dependencyObject) |  | 
+| `DependencyObject` | RecursiveContainerFromItem(this `ItemContainerGenerator` generator, `Object` item) | Recursively search for the `System.Windows.UIElement` container corresponding to the given item. | 
+
+
