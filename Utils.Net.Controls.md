@@ -96,7 +96,7 @@ Properties
 | --- | --- | --- | 
 | `String` | Hotkey | Gets or sets the assigned hotkey. | 
 | `ImageSource` | IconSource | Gets or sets the `System.Windows.Media.ImageSource` of the icon. | 
-| `Size` | IconWidth | Gets or sets the width of the icon. | 
+| `Double` | IconWidth | Gets or sets the width of the icon. | 
 | `String` | Label | Gets or sets the label of the `Utils.Net.Controls.ToolTip`. | 
 
 
