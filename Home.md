@@ -6,9 +6,11 @@
 
 ## [Utils.Net.Common](Utils.Net.Common)
 
+- [`BindingProxy`](Utils.Net.Common#bindingproxy)
 - [`EventArgs<T>`](Utils.Net.Common#eventargst)
 - [`RelayCommand`](Utils.Net.Common#relaycommand)
 - [`RelayCommand<T>`](Utils.Net.Common#relaycommandt)
+- [`ValidationRule`](Utils.Net.Common#validationrule)
 
 ## [Utils.Net.Controls](Utils.Net.Controls)
 
@@ -39,6 +41,7 @@
 ## [Utils.Net.Helpers](Utils.Net.Helpers)
 
 - [`ActiveDirectoryHelper`](Utils.Net.Helpers#activedirectoryhelper)
+- [`RelativeFontSizeHelper`](Utils.Net.Helpers#relativefontsizehelper)
 - [`WPFHelper`](Utils.Net.Helpers#wpfhelper)
 
 ## [Utils.Net.Interactivity](Utils.Net.Interactivity)

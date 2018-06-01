@@ -21,6 +21,29 @@ Static Methods
 | `Boolean` | ValidateCredentials(`String` userName, `String` password) | Validates the username and password of a given user. | 
 
 
+## `RelativeFontSizeHelper`
+
+Helper class which allow setting a relative FontSize.
+```csharp
+public class Utils.Net.Helpers.RelativeFontSizeHelper
+
+```
+
+Static Fields
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `DependencyProperty` | RelativeFontSizeProperty | Identifies the attached RelativeFontSize dependency property. | 
+
+
+Static Methods
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `Double` | GetRelativeFontSize(`DependencyObject` obj) | Get value of the `Utils.Net.Helpers.RelativeFontSizeHelper.RelativeFontSizeProperty` dependency property. | 
+| `void` | SetRelativeFontSize(`DependencyObject` obj, `Double` value) | Set value to the `Utils.Net.Helpers.RelativeFontSizeHelper.RelativeFontSizeProperty` dependency property. | 
+
+
 ## `WPFHelper`
 
 Provides a set of static methods for work with WPF objects.

@@ -1,3 +1,34 @@
+## `BindingProxy`
+
+Represent a `System.Windows.Freezable` object which allow to bind to `Utils.Net.Common.BindingProxy.Data` property.
+```csharp
+public class Utils.Net.Common.BindingProxy
+    : Freezable, ISealable
+
+```
+
+Properties
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `Object` | Data | Gets or sets the bindable data. | 
+
+
+Methods
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `T` | As() |  | 
+| `Freezable` | CreateInstanceCore() | Creates a new instance of the `System.Windows.Freezable` derived class. | 
+
+
+Static Fields
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `DependencyProperty` | DataProperty | Identifies the `Utils.Net.Common.BindingProxy.Data` dependency property. | 
+
+
 ## `EventArgs<T>`
 
 Represents a class that provides a value to use for events.
@@ -46,4 +77,27 @@ public class Utils.Net.Common.RelayCommand<T>
     : RelayCommand, ICommand
 
 ```
+
+## `ValidationRule`
+
+Provides a way to create a delegate rule in order to check the validity of user input.
+```csharp
+public class Utils.Net.Common.ValidationRule
+    : ValidationRule
+
+```
+
+Properties
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `BindingProxy` | Validator | Gets or sets `Utils.Net.Common.BindingProxy` to the `Utils.Net.Common.ValidationRule.ValidationDelegate`. | 
+
+
+Methods
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `ValidationResult` | Validate(`Object` value, `CultureInfo` cultureInfo) | Performs validation checks on a value. | 
+
 
