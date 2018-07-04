@@ -47,6 +47,51 @@ Static Methods
 | `ProgressDialog` | Show(`Window` owner, `String` caption, `Double` maximum, `String` message = ) | Start new `Utils.Net.Dialogs.ProgressDialog` window. | 
 
 
+## `SettingsDialog`
+
+Interaction logic for SettingsDialog.xaml
+```csharp
+public class Utils.Net.Dialogs.SettingsDialog
+    : UserControl, IResource, IAnimatable, IInputElement, IFrameworkInputElement, ISupportInitialize, IHaveResources, IQueryAmbient, IAddChild, IComponentConnector
+
+```
+
+Fields
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `ContentPresenter` | content |  | 
+
+
+Properties
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `Dictionary<String, ICommand>` | Commands | Gets the dictionary of all `System.Windows.Input.ICommand` that can be used. | 
+| `Boolean` | ExpandableGroups | Gets or sets a value indicating whether the property groups will be expandable. | 
+| `Boolean` | FixedSize | Gets or sets a value indicating whether the dialog will be with fixed size. | 
+| `GetEditorDelegate` | GetEditorHandler | Gets or sets the `Utils.Net.Dialogs.SettingsDialog.GetEditorDelegate` handler. | 
+| `Object` | Settings | Gets the object containing the settings. | 
+| `Int32` | UpdateDelay | Gets or sets the amount of time, in milliseconds, to wait before updating the  binding source after the value on the target changes. | 
+| `UpdateSourceTrigger` | UpdateSourceTrigger | Gets or sets a value that determines the timing of binding source updates. | 
+
+
+Methods
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `void` | InitializeComponent() | InitializeComponent | 
+| `void` | OnKeyDown(`KeyEventArgs` e) | Invoked when an unhandled `System.Windows.Input.Keyboard.KeyDownEvent` attached event  reaches an element in its route that is derived from this class. | 
+
+
+Static Methods
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `Boolean` | Show(`String` caption, `Object` settings, `Dictionary<String, ICommand>` commands = null, `GetEditorDelegate` getEditorHandler = null) | Show `Utils.Net.Dialogs.SettingsDialog` window. | 
+| `Boolean` | Show(`Window` owner, `String` caption, `Object` settings, `Dictionary<String, ICommand>` commands = null, `GetEditorDelegate` getEditorHandler = null) | Show `Utils.Net.Dialogs.SettingsDialog` window. | 
+
+
 ## `SimpleInputDialog`
 
 Interaction logic for SimpleInputDialog.xaml

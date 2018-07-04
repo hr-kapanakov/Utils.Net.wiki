@@ -4,6 +4,11 @@
 
 - [`SortAdorner`](Utils.Net.Adorners#sortadorner)
 
+## [Utils.Net.Attributes](Utils.Net.Attributes)
+
+- [`NumericAttribute`](Utils.Net.Attributes#numericattribute)
+- [`SettingAttribute`](Utils.Net.Attributes#settingattribute)
+
 ## [Utils.Net.Common](Utils.Net.Common)
 
 - [`BindingProxy`](Utils.Net.Common#bindingproxy)
@@ -31,6 +36,7 @@
 ## [Utils.Net.Dialogs](Utils.Net.Dialogs)
 
 - [`ProgressDialog`](Utils.Net.Dialogs#progressdialog)
+- [`SettingsDialog`](Utils.Net.Dialogs#settingsdialog)
 - [`SimpleInputDialog`](Utils.Net.Dialogs#simpleinputdialog)
 
 ## [Utils.Net.Extensions](Utils.Net.Extensions)

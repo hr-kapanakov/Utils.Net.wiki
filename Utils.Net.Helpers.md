@@ -58,8 +58,8 @@ Static Methods
 | --- | --- | --- | 
 | `void` | CheckAndInvoke(this `Dispatcher` dispatcher, `Action` callback) | Executes the specified `System.Action` synchronously on the thread the set `System.Windows.Threading.Dispatcher` is associated with. | 
 | `T` | CheckAndInvoke(this `Dispatcher` dispatcher, `Func<T>` callback) | Executes the specified `System.Action` synchronously on the thread the set `System.Windows.Threading.Dispatcher` is associated with. | 
-| `T` | FindVisualAncestor(this `DependencyObject` dependencyObject, `Func<T, Boolean>` condition = null) |  | 
-| `T` | FindVisualDescendant(this `DependencyObject` dependencyObject, `Func<T, Boolean>` condition = null) |  | 
+| `T` | FindVisualAncestor(this `DependencyObject` dependencyObject, `Func<T, Boolean>` condition = null) | Try to find first visual ancestor from the specified type of the `System.Windows.DependencyObject`. | 
+| `T` | FindVisualDescendant(this `DependencyObject` dependencyObject, `Func<T, Boolean>` condition = null) | Try to find first visual descendant from the specified type of the `System.Windows.DependencyObject`. | 
 | `DependencyObject` | RecursiveContainerFromItem(this `ItemContainerGenerator` generator, `Object` item) | Recursively search for the `System.Windows.UIElement` container corresponding to the given item. | 
 
 

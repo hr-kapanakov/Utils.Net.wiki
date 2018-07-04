@@ -122,6 +122,6 @@ Methods
 | Type | Name | Summary | 
 | --- | --- | --- | 
 | `void` | OnPropertyChanged(`String` propertyName = null) | Invokes property changed event for a specified changed property. | 
-| `Boolean` | SetPropertyBackingField(`T&` backingField, `T` value, `String` propertyName = null) |  | 
+| `Boolean` | SetPropertyBackingField(`T&` backingField, `T` value, `String` propertyName = null) | Sets a non-automatic property backing field and invokes property changed event. | 
 
 

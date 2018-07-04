@@ -18,7 +18,7 @@ Methods
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
-| `T` | As() |  | 
+| `T` | As() | Cast `Utils.Net.Common.BindingProxy.Data` to the set type. | 
 | `Freezable` | CreateInstanceCore() | Creates a new instance of the `System.Windows.Freezable` derived class. | 
 
 
