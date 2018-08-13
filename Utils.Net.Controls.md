@@ -1,3 +1,100 @@
+## `Button`
+
+Extended `System.Windows.Controls.Button`.
+```csharp
+public class Utils.Net.Controls.Button
+    : Button, IResource, IAnimatable, IInputElement, IFrameworkInputElement, ISupportInitialize, IHaveResources, IQueryAmbient, IAddChild, ICommandSource
+
+```
+
+Properties
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `CornerRadius` | CornerRadius | Gets or sets the corner radius of the `System.Windows.Controls.Border`. | 
+
+
+Methods
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `void` | OnApplyTemplate() | Is called when a control template is applied. | 
+
+
+Static Fields
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `DependencyProperty` | CornerRadiusProperty | Identifies the `Utils.Net.Controls.Button.CornerRadius` dependency property. | 
+
+
+## `ComboBox`
+
+Extended `System.Windows.Controls.TextBox`.
+```csharp
+public class Utils.Net.Controls.ComboBox
+    : ComboBox, IResource, IAnimatable, IInputElement, IFrameworkInputElement, ISupportInitialize, IHaveResources, IQueryAmbient, IAddChild, IGeneratorHost, IContainItemStorage
+
+```
+
+Properties
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `CornerRadius` | CornerRadius | Gets or sets the corner radius of the `Utils.Net.Controls.ComboBox`. | 
+| `Func<Object, String, Boolean>` | Filter | Gets or sets function for items filtering. | 
+| `String` | Hint | Gets or sets the hint text shown in the `Utils.Net.Controls.ComboBox.TextBox`. | 
+| `ImageSource` | IconSource | Gets or sets the `System.Windows.Media.ImageSource` of the `Utils.Net.Controls.ComboBox.TextBox` icon. | 
+
+
+Methods
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `void` | OnApplyTemplate() | Is called when a control template is applied. | 
+| `void` | OnSelectionChanged(`SelectionChangedEventArgs` e) | Responds to a `Utils.Net.Controls.ComboBox` selection change by raising a  `System.Windows.Controls.Primitives.Selector.SelectionChanged` event. | 
+
+
+Static Fields
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `DependencyProperty` | CornerRadiusProperty | Identifies the `Utils.Net.Controls.ComboBox.CornerRadius` dependency property. | 
+| `DependencyProperty` | FilterProperty | Identifies the `Utils.Net.Controls.ComboBox.Filter` dependency property. | 
+| `DependencyProperty` | HintProperty | Identifies the `Utils.Net.Controls.ComboBox.Hint` dependency property. | 
+| `DependencyProperty` | IconSourceProperty | Identifies the `Utils.Net.Controls.ComboBox.IconSource` dependency property. | 
+
+
+## `Expander`
+
+Extended `System.Windows.Controls.Expander`.
+```csharp
+public class Utils.Net.Controls.Expander
+    : Expander, IResource, IAnimatable, IInputElement, IFrameworkInputElement, ISupportInitialize, IHaveResources, IQueryAmbient, IAddChild
+
+```
+
+Properties
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `ControlTemplate` | ToggleButtonTemplate | Gets or sets the corner radius of the `System.Windows.Controls.Border`. | 
+
+
+Methods
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `void` | OnApplyTemplate() | Is called when a control template is applied. | 
+
+
+Static Fields
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `DependencyProperty` | ToggleButtonTemplateProperty | Identifies the `System.Windows.CornerRadius` dependency property. | 
+
+
 ## `NumericBox`
 
 The control provides a `Utils.Net.Controls.TextBox` with button spinners that allow incrementing and decrementing  double values by using the spinner buttons, keyboard up/down arrows, or mouse wheel.
@@ -79,6 +176,36 @@ Static Fields
 | `DependencyProperty` | HintProperty | Identifies the `Utils.Net.Controls.TextBox.Hint` dependency property. | 
 | `DependencyProperty` | IconSourceProperty | Identifies the `Utils.Net.Controls.TextBox.IconSource` dependency property. | 
 | `DependencyProperty` | ShowClearButtonProperty | Identifies the `Utils.Net.Controls.TextBox.ShowClearButton` dependency property. | 
+
+
+## `ToggleButton`
+
+Extended `System.Windows.Controls.Primitives.ToggleButton`.
+```csharp
+public class Utils.Net.Controls.ToggleButton
+    : ToggleButton, IResource, IAnimatable, IInputElement, IFrameworkInputElement, ISupportInitialize, IHaveResources, IQueryAmbient, IAddChild, ICommandSource
+
+```
+
+Properties
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `CornerRadius` | CornerRadius | Gets or sets the corner radius of the `System.Windows.Controls.Border`. | 
+
+
+Methods
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `void` | OnApplyTemplate() | Is called when a control template is applied. | 
+
+
+Static Fields
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `DependencyProperty` | CornerRadiusProperty | Identifies the `Utils.Net.Controls.ToggleButton.CornerRadius` dependency property. | 
 
 
 ## `ToolTip`

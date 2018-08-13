@@ -31,6 +31,7 @@ Methods
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
+| `Delegate` | _CreateDelegate(`Type` delegateType, `String` handler) |  | 
 | `void` | Dispose() | Performs application-defined tasks associated with freeing, releasing, or resetting unmanaged resources. | 
 | `void` | Dispose(`Boolean` disposing) | Performs application-defined tasks associated with freeing, releasing, or resetting unmanaged resources. | 
 | `void` | InitializeComponent() | InitializeComponent | 
@@ -80,6 +81,7 @@ Methods
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
+| `Delegate` | _CreateDelegate(`Type` delegateType, `String` handler) |  | 
 | `void` | InitializeComponent() | InitializeComponent | 
 | `void` | OnKeyDown(`KeyEventArgs` e) | Invoked when an unhandled `System.Windows.Input.Keyboard.KeyDownEvent` attached event  reaches an element in its route that is derived from this class. | 
 
@@ -121,6 +123,7 @@ Methods
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
+| `Delegate` | _CreateDelegate(`Type` delegateType, `String` handler) |  | 
 | `void` | InitializeComponent() | InitializeComponent | 
 | `void` | OnKeyDown(`KeyEventArgs` e) | Invoked when an unhandled `System.Windows.Input.Keyboard.KeyDownEvent` attached event  reaches an element in its route that is derived from this class. | 
 

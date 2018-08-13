@@ -19,8 +19,12 @@
 
 ## [Utils.Net.Controls](Utils.Net.Controls)
 
+- [`Button`](Utils.Net.Controls#button)
+- [`ComboBox`](Utils.Net.Controls#combobox)
+- [`Expander`](Utils.Net.Controls#expander)
 - [`NumericBox`](Utils.Net.Controls#numericbox)
 - [`TextBox`](Utils.Net.Controls#textbox)
+- [`ToggleButton`](Utils.Net.Controls#togglebutton)
 - [`ToolTip`](Utils.Net.Controls#tooltip)
 - [`VirtualizingWrapPanel`](Utils.Net.Controls#virtualizingwrappanel)
 
@@ -96,4 +100,8 @@
 - [`TreeItemViewModel`](Utils.Net.ViewModels#treeitemviewmodel)
 - [`TreeItemViewModel<T>`](Utils.Net.ViewModels#treeitemviewmodelt)
 - [`ViewModelBase`](Utils.Net.ViewModels#viewmodelbase)
+
+## [XamlGeneratedNamespace](XamlGeneratedNamespace)
+
+- [`GeneratedInternalTypeHelper`](XamlGeneratedNamespace#generatedinternaltypehelper)
 
