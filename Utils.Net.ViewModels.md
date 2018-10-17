@@ -97,7 +97,7 @@ Methods
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
-| `void` | Propagate(`Action<TreeItemViewModel<T>>` action) | Execute `System.Action` and propagate it through the children. | 
+| `void` | Propagate(`Action<TreeItemViewModel<T>>` action) | Execute `System.Action`1` and propagate it through the children. | 
 | `String` | ToString() | Overrides the default ToString method. | 
 
 

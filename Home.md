@@ -42,6 +42,7 @@
 - [`ProgressDialog`](Utils.Net.Dialogs#progressdialog)
 - [`SettingsDialog`](Utils.Net.Dialogs#settingsdialog)
 - [`SimpleInputDialog`](Utils.Net.Dialogs#simpleinputdialog)
+- [`TutorialDialog`](Utils.Net.Dialogs#tutorialdialog)
 
 ## [Utils.Net.Extensions](Utils.Net.Extensions)
 
@@ -86,12 +87,22 @@
 - [`IDBConnectionManager`](Utils.Net.Interfaces#idbconnectionmanager)
 - [`IMailManager`](Utils.Net.Interfaces#imailmanager)
 - [`INavigationManager`](Utils.Net.Interfaces#inavigationmanager)
+- [`ITutorialManager`](Utils.Net.Interfaces#itutorialmanager)
+
+## [Utils.Net.Interfaces.Tutorial](Utils.Net.Interfaces.Tutorial)
+
+- [`ITutorialItem`](Utils.Net.Interfaces.Tutorial#itutorialitem)
 
 ## [Utils.Net.Managers](Utils.Net.Managers)
 
 - [`DBConnectionManager`](Utils.Net.Managers#dbconnectionmanager)
 - [`MailManager`](Utils.Net.Managers#mailmanager)
 - [`NavigationManager`](Utils.Net.Managers#navigationmanager)
+- [`TutorialManager`](Utils.Net.Managers#tutorialmanager)
+
+## [Utils.Net.Managers.Tutorial](Utils.Net.Managers.Tutorial)
+
+- [`TutorialItem`](Utils.Net.Managers.Tutorial#tutorialitem)
 
 ## [Utils.Net.ViewModels](Utils.Net.ViewModels)
 

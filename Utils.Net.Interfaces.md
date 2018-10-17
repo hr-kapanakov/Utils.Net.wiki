@@ -86,3 +86,44 @@ Methods
 | `Boolean` | NavigateTo(`Control` control, `Boolean` clearForwardStack = True) | Navigates to specified control and sets is as `Utils.Net.Interfaces.INavigationManager.CurrentControl`. | 
 
 
+## `ITutorialManager`
+
+Provides functionality to create a interactive tutorial.
+```csharp
+public interface Utils.Net.Interfaces.ITutorialManager
+
+```
+
+Properties
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `ITutorialItem` | CurrentItem | Gets the current `Utils.Net.Interfaces.Tutorial.ITutorialItem`. | 
+| `String` | CurrentItemId | Gets the `Utils.Net.Managers.TutorialManager.ItemIdProperty` of the current target `System.Windows.FrameworkElement`. | 
+| `Boolean` | DontShowAgain | Gets or sets a value indicating whether "Don't show again" button is checked in the `Utils.Net.Dialogs.TutorialDialog`. | 
+| `Boolean` | IsStarted | Gets a value indicating whether the tutorial is already started. | 
+| `Dictionary<String, ITutorialItem>` | Items | Gets a `System.Collections.Generic.Dictionary`2` with different steps in the tutorial.  The key of the dictionary is the `Utils.Net.Managers.TutorialManager.ItemIdProperty` of the target `System.Windows.FrameworkElement`.  If the key is invalid (no element with such ItemId) the `Utils.Net.Dialogs.TutorialDialog` wan't highlight target. | 
+| `Boolean` | ShowDontShowAgainCheckbox | Gets or sets a value indicating whether "Don't show again" check box should be visible. | 
+
+
+Events
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `EventHandler<EventArgs<ITutorialItem>>` | CurrentItemChanged | Occurs when the current item of the tutorial get changed. | 
+| `EventHandler<EventArgs<Boolean>>` | DontShowAgainChanged | Occurs when the `Utils.Net.Interfaces.ITutorialManager.DontShowAgain` property get changed. | 
+| `EventHandler` | Started | Occurs when the tutorial starts. | 
+| `EventHandler` | Stopped | Occurs when the tutorial stops. | 
+
+
+Methods
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `void` | Dispose() | Performs application-defined tasks associated with freeing, releasing, or resetting unmanaged resources. | 
+| `Boolean` | Next() | Go to next step of the tutorial. Stop the tutorial if the end is reached. | 
+| `Boolean` | Previous() | Go to previous step of the tutorial. Stop the tutorial if the begining is reached. | 
+| `Boolean` | Start() | Start the tutorial. | 
+| `void` | Stop() | Stop the tutorial. | 
+
+

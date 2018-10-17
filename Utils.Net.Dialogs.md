@@ -136,3 +136,52 @@ Static Methods
 | `String` | GetText(`Window` owner, `String` caption, `String` message = , `String` input = ) | Get `System.String` as user input by showing `Utils.Net.Dialogs.SimpleInputDialog` window. | 
 
 
+## `TutorialDialog`
+
+Interaction logic for TutorialDialog.xaml
+```csharp
+public class Utils.Net.Dialogs.TutorialDialog
+    : UserControl, IResource, IAnimatable, IInputElement, IFrameworkInputElement, ISupportInitialize, IHaveResources, IQueryAmbient, IAddChild, IComponentConnector
+
+```
+
+Fields
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `CheckBox` | CheckBox |  | 
+| `Button` | CloseButton |  | 
+| `Button` | NextButton |  | 
+| `Button` | PreviousButton |  | 
+| `TextBlock` | TextBlock |  | 
+| `TextBlock` | TitleBlock |  | 
+
+
+Properties
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `Boolean` | IsCheckboxVisible | Gets or sets a value indicating whether the "Don't show again" checkbox will be visible. | 
+| `Boolean` | IsCloseButtonVisible | Gets or sets a value indicating whether the close button should be visible. | 
+| `TutorialManager` | Manager | Gets the manager of the tutorial. | 
+| `String` | NextButtonText | Gets or sets the text of the next button. | 
+| `String` | PreviousButtonText | Gets or sets the text of the previous button. | 
+
+
+Methods
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `Delegate` | _CreateDelegate(`Type` delegateType, `String` handler) |  | 
+| `void` | InitializeComponent() | InitializeComponent | 
+| `void` | OnPreviewKeyDown(`KeyEventArgs` e) | Invoked when an unhandled `System.Windows.Input.Keyboard.PreviewKeyDownEvent` attached  event reaches an element in its route that is derived from this class. | 
+
+
+Static Methods
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `Popup` | ShowBorder(`FrameworkElement` target, `Color` color, `Thickness` thickness) | Show border over the set target element with set color. | 
+| `Popup` | ShowPopup(`TutorialManager` manager, `String` title, `String` text, `PlacementMode` placement, `UIElement` placementTarget, `String` previousButtonText = Previous, `String` nextButtonText = Next, `Boolean` isCloseButtonVisible = True, `Boolean` isCheckboxVisible = True) | Show `Utils.Net.Dialogs.TutorialDialog` popup. | 
+
+
